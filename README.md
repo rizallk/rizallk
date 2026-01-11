@@ -1,4 +1,4 @@
-## Hi there 👋
+# Hi there 👋
 Hi! I'm Rizal, Software Engineer and Tech Enthusiast who enjoys coding, designing, and making music. Currently exploring web app development—sometimes working on full-stack projects, but with a stronger focus on front-end development.
 
 
